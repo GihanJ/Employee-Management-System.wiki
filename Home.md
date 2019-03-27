@@ -1,11 +1,11 @@
 Employee management system is a part of an Office Management System(Group Project).Complete project had 8 systems including the employee management system. 
 
-Used Technologies :
+**Used Technologies** :
 
-Java
-Spring Boot
-MySQL
-Ajax
+* Java
+* Spring Boot
+* MySQL
+* Ajax
 
 Below mentioned are the main components of the employee management system : 
 
